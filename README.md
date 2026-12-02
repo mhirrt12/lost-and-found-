@@ -243,3 +243,14 @@ For support, email support@campusfind.app or create an issue in this repository.
 ---
 
 **CampusFind** - Reuniting lost items with their owners, one verification at a time. 🎯
+## Team Members and Repositories
+
+| No. | Student Name | GitHub Repository |
+|---|---|---|
+| 1 | Kalkidan Tamene | [Repository](https://github.com/mhirrt12/lost-and-found-) |
+| 2 | Sara Tadese | [Repository](https://github.com/Sara-T7/lost-and-found-) |
+| 3 | Barkot Dereje | [Repository](https://github.com/barkotdereje/lost-and-found-) |
+
+## Original Application Demonstration
+
+Video recorded before project modifications: [Watch Demo](https://drive.google.com/file/d/1Wby3bFGzFAv2bbmGcgFdVP-gOjz0j_q2/view)
